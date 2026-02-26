@@ -12,3 +12,6 @@ AWS Services: Amazon Bedrock, AWS Lambda, Amazon Relational Database Service, Am
 
 My solution and system architecture:
 <img width="1619" height="1044" alt="478631663-e4db90ab-5209-4f54-96c9-6138cba5c4ae" src="https://github.com/user-attachments/assets/162bba2d-52c2-4368-b490-d9c92b6fac21" />
+
+Proof of completion:
+![WhatsApp Image 2026-02-26 at 9 52 08 AM](https://github.com/user-attachments/assets/78103f51-c4ce-4a9f-aa31-632856e7d4d4)
